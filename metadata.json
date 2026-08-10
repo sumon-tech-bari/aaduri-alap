@@ -1,0 +1,6 @@
+{
+  "name": "আদুরি আলাপ",
+  "description": "আপনজনের সাথে সহজেই আলাপ করুন — Modern Private Messaging Platform. Developed By- Sumon",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
